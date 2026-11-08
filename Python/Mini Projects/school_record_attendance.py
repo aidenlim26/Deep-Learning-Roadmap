@@ -20,4 +20,4 @@ for n in range(4):
 
 print(running_total)
 
-    
+

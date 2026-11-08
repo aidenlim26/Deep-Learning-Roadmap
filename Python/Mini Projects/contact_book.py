@@ -2,7 +2,7 @@
 # #This will help you practice working with data structures like lists or dictionaries.
 
 # TODO: Create an empty dictionary to hold all contacts.
-#   - Key: the contact's name
+#   - Key: the contact's name   
 #   - Value: their details (a phone number, or a nested dictionary with phone, email, etc.)
 
 
